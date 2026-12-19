@@ -1,0 +1,29 @@
+PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)
+Options in effect:
+  --allow-no-sex
+  --bfile data/cattle_hd_qc
+  --cow
+  --extract data/ld.prune.in
+  --make-bed
+  --nonfounders
+  --out data/cattle_hd_pruned
+
+Hostname: DESKTOP-PF0Q187
+Working directory: /mnt/c/Users/USER/Documents/cattle-diversity
+Start time: Sat Dec 19 12:51:41 2026
+
+Random number seed: 1797681101
+7609 MB RAM detected; reserving 3804 MB for main workspace.
+707014 variants loaded from .bim file.
+283 cattle (172 males, 111 females) loaded from .fam.
+--extract: 79702 variants remaining.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 283 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is 0.997681.
+79702 variants and 283 cattle pass filters and QC.
+Note: No phenotypes present.
+--make-bed to data/cattle_hd_pruned.bed + data/cattle_hd_pruned.bim +
+data/cattle_hd_pruned.fam ... done.
+
+End time: Sat Dec 19 12:52:08 2026

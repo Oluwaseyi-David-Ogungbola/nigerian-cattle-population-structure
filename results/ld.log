@@ -1,0 +1,56 @@
+PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)
+Options in effect:
+  --allow-no-sex
+  --bfile data/cattle_hd_qc
+  --cow
+  --indep-pairwise 50 5 0.2
+  --nonfounders
+  --out data/ld
+
+Hostname: DESKTOP-PF0Q187
+Working directory: /mnt/c/Users/USER/Documents/cattle-diversity
+Start time: Sat Dec 19 12:51:11 2026
+
+Random number seed: 1797681071
+7609 MB RAM detected; reserving 3804 MB for main workspace.
+707014 variants loaded from .bim file.
+283 cattle (172 males, 111 females) loaded from .fam.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 283 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is 0.997989.
+707014 variants and 283 cattle pass filters and QC.
+Note: No phenotypes present.
+Pruned 40133 variants from chromosome 1, leaving 4573.
+Pruned 34459 variants from chromosome 2, leaving 4032.
+Pruned 30456 variants from chromosome 3, leaving 3719.
+Pruned 29922 variants from chromosome 4, leaving 3748.
+Pruned 30039 variants from chromosome 5, leaving 3485.
+Pruned 30610 variants from chromosome 6, leaving 3599.
+Pruned 28557 variants from chromosome 7, leaving 3354.
+Pruned 29214 variants from chromosome 8, leaving 3195.
+Pruned 26544 variants from chromosome 9, leaving 3437.
+Pruned 25925 variants from chromosome 10, leaving 3340.
+Pruned 27527 variants from chromosome 11, leaving 3320.
+Pruned 22073 variants from chromosome 12, leaving 2879.
+Pruned 20202 variants from chromosome 13, leaving 2439.
+Pruned 21333 variants from chromosome 14, leaving 2526.
+Pruned 20944 variants from chromosome 15, leaving 2736.
+Pruned 20647 variants from chromosome 16, leaving 2627.
+Pruned 18888 variants from chromosome 17, leaving 2546.
+Pruned 16307 variants from chromosome 18, leaving 2312.
+Pruned 15893 variants from chromosome 19, leaving 2268.
+Pruned 18343 variants from chromosome 20, leaving 2296.
+Pruned 18143 variants from chromosome 21, leaving 2154.
+Pruned 15156 variants from chromosome 22, leaving 2221.
+Pruned 12514 variants from chromosome 23, leaving 2104.
+Pruned 16105 variants from chromosome 24, leaving 1873.
+Pruned 10742 variants from chromosome 25, leaving 1671.
+Pruned 12716 variants from chromosome 26, leaving 1932.
+Pruned 10873 variants from chromosome 27, leaving 1768.
+Pruned 10813 variants from chromosome 28, leaving 1726.
+Pruned 12234 variants from chromosome 29, leaving 1822.
+Pruning complete.  627312 of 707014 variants removed.
+Marker lists written to data/ld.prune.in and data/ld.prune.out .
+
+End time: Sat Dec 19 12:51:41 2026
